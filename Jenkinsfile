@@ -26,7 +26,7 @@ pipeline {
         stage('Application') {
             steps {
                 dir('app') {
-                    git url: 'https://github.com/spring-projects/spring-petclinic.git', branch: 'master'
+                    git url: 'https://github.com/spring-projects/spring-petclinic.git', branch: 'main'
                 }
             }
         }
