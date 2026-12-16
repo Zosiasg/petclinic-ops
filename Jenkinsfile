@@ -99,5 +99,12 @@ pipeline {
                 }
             }
         }
+        stage('Entry Point') {
+            steps {
+                script {
+                    runCommand('docker run --rm --network burger-net curlimages/curl:8.18.0 --fail --silent --show-error --retry 5 --retry-connrefused --retry-delay 2 --max-time 5 http://burger-proxy/')
+                }
+            }
+        }
     }
 }
